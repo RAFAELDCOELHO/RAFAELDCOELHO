@@ -8,7 +8,7 @@
 
 | Project | What it is | Honest status |
 | :-- | :-- | :-- |
-| **[horizonte](https://github.com/RAFAELDCOELHO/horizonte)** | Day-ahead, hour-by-hour wind and solar generation forecasts for Northeast Brazil, with an 80% band, from public data only (ONS and open weather models). Each forecast is written once, before the fact. | At 2 plants it beats the grid operator's schedule; for the Northeast as a whole the operator still wins. |
+| **[horizonte](https://github.com/RAFAELDCOELHO/horizonte)** | Day-ahead, hour-by-hour wind and solar generation forecasts for Northeast Brazil, with an 80% band, from public data only (ONS and open weather models). Each forecast is written once, before the fact. | In a leak-free backtest (Jan 2025 to Oct 2026) it beats the grid operator's schedule at 2 plants; for the Northeast as a whole the operator still wins. Live scores since 13 Oct 2026 are public, misses included. |
 | **[fiel-ancoras](https://github.com/RAFAELDCOELHO/fiel-ancoras)** | Public sha256 and Merkle anchors for a hash-chained archive of Brazilian power-sector open data, with a stdlib-only verifier. | Proves the archive was not rewritten after each anchor date; says nothing about the data itself. |
 
 ## Trusting AI coding agents
