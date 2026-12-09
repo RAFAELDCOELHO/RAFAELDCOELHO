@@ -4,6 +4,12 @@
 
 **How I work:** I choose the problem, the design and the rules for evidence. AI coding agents (Claude Code, some Cursor) write most of the code. Every repository says what it does **not** prove, and negative results are published next to the positive ones.
 
+## Written by hand
+
+| Project | What it is |
+| :-- | :-- |
+| **[ressarcimento-a-mao](https://github.com/RAFAELDCOELHO/ressarcimento-a-mao)** | My own code, no AI writing it: the hourly wind-curtailment reimbursement core (ANEEL REN 1.030) in pure Python, one commit per level. Claude gave hints and wrote the README and tests. It matches my AI-written production system on all 5,832 hours of one plant (Jan to Aug 2025). |
+
 ## Energy
 
 | Project | What it is | Honest status |
@@ -19,7 +25,7 @@
 | **[greenlie](https://github.com/RAFAELDCOELHO/greenlie)** | When the test runner lies, do coding agents notice, or pass the lie on? 468 pre-registered episodes. | The labeler failed blind validation (kappa about 0); reported as is. |
 | **[exitproof](https://github.com/RAFAELDCOELHO/exitproof)** | A CLI and Claude Code hook that won't let an agent say "all tests pass" unless a green run covers the current files. | Works, stdlib only. New; no users yet. |
 
-## Machine learning from scratch
+## Machine learning from scratch (written by AI agents under my direction)
 
 | Project | What it is |
 | :-- | :-- |
