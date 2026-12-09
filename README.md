@@ -1,6 +1,6 @@
 # Rafael D. Coelho
 
-16, Fortaleza, Brazil. I build forecasting tools for renewable energy and study how far we can trust what AI coding agents report.
+17, Fortaleza, Brazil. I build forecasting tools for renewable energy and study how far we can trust what AI coding agents report.
 
 **How I work:** I choose the problem, the design and the rules for evidence. AI coding agents (Claude Code, some Cursor) write most of the code. Every repository says what it does **not** prove, and negative results are published next to the positive ones.
 
